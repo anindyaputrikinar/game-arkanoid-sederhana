@@ -41,8 +41,8 @@ class Picture(Area):
 racket_x = 250
 racket_y = 300
 player_speed = 3
-player = Picture("platform.png", racket_x, racket_y, 120, 30)
-ball = Picture("ball.png", 250, 250, 50, 50)
+player = Picture("assets\platform.png", racket_x, racket_y, 120, 30)
+ball = Picture("assets\ball.png", 250, 250, 50, 50)
 
 row_count = 9
 line_count = 3
@@ -57,7 +57,7 @@ for i in range(line_count):
     y = start_y + 55 * i
 
     for j in range(row_count):
-        enemy = Picture("enemy.png", x, y, 50, 50)
+        enemy = Picture("assets\enemy.png", x, y, 50, 50)
         enemy_list.append(enemy)
         x += 55
 
